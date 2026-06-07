@@ -8,6 +8,16 @@ Dejavu can memorize audio by listening to it once and fingerprinting it. Then by
 
 Note: for voice recognition, *Dejavu is not the right tool!* Dejavu excels at recognition of exact signals with reasonable amounts of noise.
 
+## How it works (internals)
+
+For a detailed, source-traced walkthrough of how fingerprinting and recognition
+work in this codebase, see [docs/](docs/README.md):
+
+- [Enroll (fingerprint) pipeline](docs/enroll-pipeline.md)
+- [Recognize pipeline](docs/recognize-pipeline.md)
+- [Data model](docs/data-model.md)
+- [Architecture](docs/architecture.md)
+
 ## Quickstart with Docker
 
 First, install [Docker](https://docs.docker.com/get-docker/).
